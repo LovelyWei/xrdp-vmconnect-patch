@@ -1,0 +1,7 @@
+xrdp-vmconnect-hook
+Copyright 2026 xrdp-vmconnect-hook contributors
+
+This repository includes header files copied from xrdp v0.10.7
+(https://github.com/neutrinolabs/xrdp), Copyright Jay Sorg and xrdp
+contributors, licensed under the Apache License, Version 2.0. The original
+copyright and license notices are retained in the header files under vendor/.

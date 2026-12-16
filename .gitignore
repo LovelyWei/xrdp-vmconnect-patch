@@ -1,0 +1,5 @@
+*.o
+*.so
+*.log
+tests/test_hook
+.DS_Store
